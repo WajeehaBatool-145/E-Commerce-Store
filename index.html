@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopEase | Online Store</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                ShopEase<span>.</span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+
+                <button id="cartBtn" class="cart-btn">
+                    🛒 Cart
+                    <span id="cartCount">0</span>
+                </button>
+
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- Main Section -->
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <h1>Discover Your Style</h1>
+
+                <p>
+                    Explore quality products at amazing prices.
+                    Find everything you need in one place.
+                </p>
+
+                <a href="#products" class="shop-btn">
+                    Shop Now
+                </a>
+
+            </div>
+
+
+            <!-- Animated Hero Visual -->
+            <div class="hero-visual">
+
+                <div class="hero-circle"></div>
+
+                <div class="floating-card card-one">
+                    <span>✦</span>
+                    <p>New Arrivals</p>
+                </div>
+
+                <div class="floating-card card-two">
+                    <span>👜</span>
+                    <p>Style & Elegance</p>
+                </div>
+
+                <div class="floating-card card-three">
+                    <span>✧</span>
+                    <p>Special Collection</p>
+                </div>
+
+                <div class="hero-center">
+
+                    <span>SHOP</span>
+
+                    <h2>YOUR<br>STYLE</h2>
+
+                    <p>Discover something beautiful</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Products Section -->
+        <section class="products-section" id="products">
+
+            <div class="section-heading">
+                <h2>Our Products</h2>
+                <p>Explore our latest collection</p>
+            </div>
+
+
+            <!-- Search -->
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search products..."
+                >
+
+            </div>
+
+            <br>
+
+
+            <!-- Category Filters -->
+            <div class="category-filters">
+
+                <button class="filter-btn active" data-category="all">
+                    All Products
+                </button>
+
+                <button class="filter-btn" data-category="electronics">
+                    Electronics
+                </button>
+
+                <button class="filter-btn" data-category="jewelery">
+                    Jewelry
+                </button>
+
+                <button class="filter-btn" data-category="clothing">
+                    Clothing
+                </button>
+
+            </div>
+
+
+            <!-- Products Grid -->
+            <div class="products-grid" id="productsGrid">
+
+                <p class="loading">Loading products...</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- About Section -->
+        <section class="about-section" id="about">
+
+            <div class="about-content">
+
+                <span class="section-tag">ABOUT SHOPEASE</span>
+
+                <h2>Shopping Made Simple & Enjoyable</h2>
+
+                <p>
+                    Welcome to ShopEase, your destination for discovering
+                    quality products at great prices. We bring together
+                    fashion, electronics, and accessories in one place
+                    to make your shopping experience easy and enjoyable.
+                </p>
+
+                <a href="#products" class="about-btn">
+                    Explore Products
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact">
+
+            <span class="section-tag">GET IN TOUCH</span>
+
+            <h2>Contact Us</h2>
+
+            <p>
+                Have a question? We'd love to hear from you.
+            </p>
+
+            <div class="contact-info">
+
+                <p>
+                    <strong>Email:</strong> support@shopease.com
+                </p>
+
+                <p>
+                    <strong>Phone:</strong> +92 300 1234567
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <p>
+            &copy; 2026 ShopEase. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- Cart Drawer -->
+    <aside class="cart-drawer" id="cartDrawer">
+
+        <div class="cart-header">
+
+            <h2>Shopping Cart</h2>
+
+            <button id="closeCart">&times;</button>
+
+        </div>
+
+        <div class="cart-items" id="cartItems">
+
+            <p>Your cart is empty.</p>
+
+        </div>
+
+        <div class="cart-summary">
+
+            <p>Subtotal: <span id="subtotal">$0.00</span></p>
+
+            <p>Tax: <span id="tax">$0.00</span></p>
+
+            <p>Shipping: <span id="shipping">$0.00</span></p>
+
+            <h3>Total: <span id="total">$0.00</span></h3>
+
+            <button id="checkoutBtn">
+                Proceed to Checkout
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- Cart Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+
+    <!-- Checkout Modal -->
+    <div class="checkout-modal" id="checkoutModal">
+
+        <div class="checkout-content">
+
+            <button id="closeCheckout">&times;</button>
+
+            <h2>Order Confirmation</h2>
+
+            <p id="checkoutMessage">
+                Your order has been placed successfully!
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- JavaScript -->
+    <script src="JS/script.js"></script>
+
+</body>
+
+</html>
